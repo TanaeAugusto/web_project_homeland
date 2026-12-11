@@ -113,9 +113,9 @@
   .lead__image {
     display: flex;
     justify-content: center;
-    max-width: 768px;
+    max-width: 320px;
     margin: 0 auto;
-    height: 480px;
+    height: 200px;
     width: 100%;
   }
 }
