@@ -1,14 +1,19 @@
 .intro {
-  margin: 90px auto;
-  max-width: 984px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 92px 148px 0 0;
+  max-width: 830px;
+  margin: 0 auto;
 }
 
 .intro__title {
   font-family: "Inter", Arial, sans-serif;
-  font-size: 54px;
   font-weight: 900;
+  font-size: 54px;
   line-height: 58px;
-  margin: 0 0 32px;
+  margin: 0 auto;
+  max-width: 830px;
 }
 
 .intro__subtitle {
@@ -16,30 +21,124 @@
   font-size: 24px;
   font-weight: 400;
   line-height: 34px;
-  margin: 0;
   max-width: 738px;
+  height: 68px;
 }
 
 .intro__author {
-  text-align: right;
   font-family: "Inter", Arial, sans-serif;
   font-size: 24px;
-  font-weight: 400;
   line-height: 34px;
-  margin: 10px 0 32px;
   max-width: 732px;
+  height: 34px;
+  text-align: right;
 }
 
 .intro__paragraph {
   font-family: "Inter", Arial, sans-serif;
   font-size: 16px;
-  font-weight: 400;
-  line-height: 26.56px;
-  margin: 0;
+  line-height: 163%;
   max-width: 722px;
+  height: 182px;
 }
 
-@media (max-width: 768px) .intro {
-  margin: 90px 0;
-  max-width: 720px;
+.lead__image {
+  display: flex;
+  justify-content: center;
+  max-width: 984px;
+  margin: 0 auto;
+  height: auto;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .intro {
+    display: flex;
+    flex-direction: column;
+    max-width: 720px;
+    height: 255px;
+    padding: 90px 24px 0;
+  }
+
+  .intro__title {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 75px;
+    font-weight: 900;
+    line-height: 79px;
+    margin: 0 auto;
+    max-width: 702px;
+    text-align: center;
+  }
+
+  .intro__subtitle {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 400;
+    line-height: 36px;
+    margin: 32px auto 64px;
+    max-width: 720px;
+    width: 100%;
+    height: 72px;
+    text-align: center;
+  }
+
+  .intro__author {
+  }
+
+  .intro__paragraph {
+  }
+  .lead__image {
+    display: flex;
+    justify-content: center;
+    max-width: 720px;
+    margin: 0 auto;
+    height: auto;
+    width: 100%;
+  }
+}
+@media (max-width: 320px) {
+  .intro {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 50px;
+    max-width: 288px;
+    margin: 0 auto;
+  }
+
+  .intro__title {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 44px;
+    margin: 0 auto;
+    max-width: 288px;
+    text-align: center;
+  }
+
+  .intro__subtitle {
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    margin: 0 auto;
+    max-width: 288px;
+    height: 40px;
+    text-align: center;
+  }
+
+  .intro__author {
+  }
+
+  .intro__paragraph {
+  }
+
+  .lead__image {
+    display: flex;
+    justify-content: center;
+    max-width: 320px;
+    margin: 0 auto;
+    height: auto;
+    width: 100%;
+  }
 }
