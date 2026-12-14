@@ -1,15 +1,14 @@
 .lead {
+  font-family: "Inter", Arial, sans-serif;
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding-top: 90px;
   max-width: 984px;
-  height: 983px;
   margin: 0 auto;
 }
 
 .lead h1 {
-  font-family: "Inter", Arial, sans-serif;
   font-size: 96px;
   font-weight: 900;
   line-height: 100px;
@@ -19,13 +18,11 @@
 }
 
 .lead p {
-  font-family: "Inter", Arial, sans-serif;
   font-size: 30px;
   font-weight: 400;
   line-height: 36px;
   margin: 32px auto 64px;
   max-width: 720px;
-  height: 72px;
   text-align: center;
 }
 
@@ -40,34 +37,30 @@
 
 @media (max-width: 768px) {
   .lead {
+    font-family: "Inter", Arial, sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding-top: 90px;
     max-width: 768px;
-    height: 765px;
     margin: 0 auto;
   }
 
   .lead h1 {
-    font-family: "Inter", Arial, sans-serif;
     font-size: 75px;
     font-weight: 900;
     line-height: 79px;
     margin: 0 auto;
     max-width: 530px;
-    height: 158px;
     text-align: center;
   }
 
   .lead p {
-    font-family: "Inter", Arial, sans-serif;
     font-size: 30px;
     font-weight: 400;
     line-height: 36px;
     margin: 25px auto 30px;
     max-width: 720px;
-    height: 72px;
   }
 
   .lead__image {
@@ -79,34 +72,30 @@
     width: 100%;
   }
 }
-@media (max-width: 320px) {
+@media (max-width: 544px) {
   .lead {
+    font-family: "Inter", Arial, sans-serif;
     display: flex;
     flex-direction: column;
     justify-content: center;
     padding-top: 50px;
     max-width: 320px;
-    height: 384px;
     margin: 0 auto;
   }
 
   .lead h1 {
-    font-family: "Inter", Arial, sans-serif;
     font-size: 40px;
     font-weight: 900;
     line-height: 44px;
     margin: 0 auto;
     max-width: 228px;
-    height: 88px;
     text-align: center;
   }
 
   .lead p {
-    font-family: "Inter", Arial, sans-serif;
     font-size: 16px;
     font-weight: 400;
     line-height: 20px;
-    height: 40px;
     text-align: center;
   }
 

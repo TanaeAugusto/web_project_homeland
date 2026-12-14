@@ -11,7 +11,7 @@
   color: #ffffff;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 1024px) {
   .footer__copyright {
     margin-top: 88px;
     text-align: center;
@@ -22,7 +22,7 @@
   }
 }
 
-@media (max-width: 320px) {
+@media (max-width: 544px) {
   .footer__copyright {
     margin-top: 64px;
     text-align: center;
